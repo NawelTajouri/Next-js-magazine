@@ -4,3 +4,4 @@ https://www.udemy.com/course/next-js-wordpress/?referralCode=49EB7D4FC7617F4FD9F
 # Blog-Magazine
 # Blog-Magazine
 # Blog-Magazine # Blog-Magazine
+# Next-js-magazine
