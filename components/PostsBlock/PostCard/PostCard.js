@@ -65,7 +65,7 @@ export const PostCard = ({ post }) => {
           href={`/blog/${post.slug}`}
           className="inline-flex items-center text-sm font-semibold text-primary transition-colors hover:text-blue-800"
         >
-          Lire l'article
+          Lire l&apos;article
           <span className="ml-2">→</span>
         </Link>
       </div>

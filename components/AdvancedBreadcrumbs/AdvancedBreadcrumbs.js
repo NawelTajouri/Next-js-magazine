@@ -3,8 +3,6 @@ import Link from "next/link";
 export default function AdvancedBreadcrumbs({ data, title }) {
     const fields = data?.data || {};
 
-    console.log("PAGETITLE",title)
-
     const {
         alignement = "left",
         separateur = "›",

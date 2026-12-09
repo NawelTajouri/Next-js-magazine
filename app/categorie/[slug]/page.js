@@ -106,7 +106,7 @@ export default async function CategoryPage({ params, searchParams }) {
                       href={`/blog/${post.slug}`}
                       className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-all duration-300 hover:gap-3"
                     >
-                      Lire l'article
+                      Lire l&apos;article
                       <span aria-hidden="true" className="text-lg leading-none">
                         →
                       </span>
