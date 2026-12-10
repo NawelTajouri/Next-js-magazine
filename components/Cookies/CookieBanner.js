@@ -40,8 +40,8 @@ export function CookieBanner() {
           <p className="text-sm text-gray-800">
             Nous utilisons des cookies nécessaires et, avec votre accord, des cookies statistiques et
             marketing. Voir la{" "}
-            <Link href="/politique-de-cookies" className="underline">
-              Politique de cookies
+            <Link href="/politique-gestion-cookies" className="underline">
+              Politique gestion cookies
             </Link>
             .
           </p>
