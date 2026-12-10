@@ -13,6 +13,7 @@ import Link from "next/link";
 import { Gallery } from "components/Gallery";
 import ContactForm from "components/ContactForm/ContactForm";
 import { getFormID } from "utils/getFormID";
+import { ManageCookiesButton } from "components/Cookies";
 
 export const RenderBlock = async ({ blocks, title, content, bodyClasses }) => {
   console.log("CONTENT:", content);
@@ -259,12 +260,19 @@ export const RenderBlock = async ({ blocks, title, content, bodyClasses }) => {
 
 
       {isPolicyPage && (
-        <div 
-        className="container mx-auto my-10 policy-content"
-          dangerouslySetInnerHTML={{
-            __html: content,
-          }}
-        />
+        <div className="container mx-auto my-10 policy-content">
+          <div
+            dangerouslySetInnerHTML={{
+              __html: (content || "").replace(
+                /Vous avez charg[ée] la politique de cookies sans le support de javascript\.[\s\S]*?en bas de la page\./gi,
+                ""
+              ),
+            }}
+          />
+          <div className="mt-6">
+            <ManageCookiesButton className="inline-flex items-center justify-center rounded-md bg-black px-5 py-2.5 text-sm text-white" />
+          </div>
+        </div>
       )}
     </>
   );
