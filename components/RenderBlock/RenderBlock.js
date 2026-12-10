@@ -14,7 +14,10 @@ import { Gallery } from "components/Gallery";
 import ContactForm from "components/ContactForm/ContactForm";
 import { getFormID } from "utils/getFormID";
 
-export const RenderBlock = async ({ blocks, title }) => {
+export const RenderBlock = async ({ blocks, title, content, bodyClasses }) => {
+  console.log("CONTENT:", content);
+  const isPolicyPage = bodyClasses?.includes("policy-page");
+
   if (!blocks?.length) {
     return null;
   }
@@ -253,6 +256,16 @@ export const RenderBlock = async ({ blocks, title }) => {
             return null;
         }
       })}
+
+
+      {isPolicyPage && (
+        <div 
+        className="container mx-auto my-10 policy-content"
+          dangerouslySetInnerHTML={{
+            __html: content,
+          }}
+        />
+      )}
     </>
   );
 };

@@ -11,7 +11,7 @@ export default async function HomePage() {
   
   return (
     <main>
-      <RenderBlock blocks={data.blocks} title={data.title} />
+      <RenderBlock blocks={data.blocks} title={data.title} content={data.content} />
     </main>
   );
 }

@@ -25,7 +25,7 @@ const widgetsData = await getFooter();
 const widgets=widgetsData.mainFooterWidgets;
 
   return (
-    <html lang="en" className={`${poppins.variable} ${ubuntu.variable}`}>
+    <html lang="fr" className={`${poppins.variable} ${ubuntu.variable}`}>
             <body className='font-body'>
                 <MainMenu
                 items={data.mainMenuItems}

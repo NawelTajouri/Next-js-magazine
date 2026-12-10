@@ -2,3 +2,176 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.policy-content h2 {
+  @apply text-2xl font-bold mt-8 mb-4;
+}
+
+.policy-content h3 {
+  @apply text-xl font-semibold mt-6 mb-3;
+}
+
+.policy-content p {
+  @apply mb-4 leading-7;
+}
+
+.policy-content ul {
+  @apply list-disc pl-6 mb-4;
+}
+
+.policy-content ol {
+  @apply list-decimal pl-6 mb-4;
+}
+
+.policy-content li {
+  @apply mb-2;
+}
+
+.policy-content a {
+  @apply underline;
+}
+
+.policy-content strong {
+  @apply font-semibold;
+}
+.policy-content .cmplz-dropdown {
+  background-color: rgba(239, 239, 239, 0.25);
+}
+
+.policy-content .cmplz-dropdown summary {
+  display: block;
+  cursor: pointer;
+  background-color: rgba(239, 239, 239, 0.5);
+  margin: 5px 0;
+  padding: 5px 10px;
+  align-items: center;
+  justify-items: stretch;
+}
+.policy-content .cmplz-dropdown summary::marker,
+.policy-content .cmplz-dropdown summary::-webkit-details-marker {
+  display: none;
+  content: "";
+}
+
+.policy-content .cmplz-dropdown summary div {
+  display: grid;
+  grid-template: "heading paragraph label checkbox chevron";
+  grid-template-columns: 2fr auto 0 auto 25px;
+  grid-gap: 15px;
+  align-items: center;
+}
+.policy-content .cmplz-dropdown summary p {
+  text-align: right;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  border-bottom: 0;
+}
+
+
+.policy-content .cmplz-dropdown summary div h3 {
+  grid-area: heading;
+  margin: 0;
+  padding: 0 5px;
+  border-bottom: 0;
+  font-size: 18px;
+}
+.policy-content .cmplz-dropdown summary div::after {
+  grid-area: chevron;
+  cursor: pointer;
+  content: "";
+  width: 18px;
+  height: 18px;
+  margin: 3px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.5s ease;
+}
+
+.policy-content .cmplz-dropdown[open] {
+  padding-bottom: 1px;
+}
+
+.policy-content .cmplz-dropdown[open] summary div::after {
+  transform: rotate(225deg);
+}
+.policy-content .cmplz-dropdown .screen-reader-text {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    overflow-wrap: normal!important;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-break: normal!important;
+}
+#cmplz-cookies-overview .cmplz-dropdown summary div input[data-category=functional], #cmplz-document .cmplz-dropdown summary div input[data-category=functional], .editor-styles-wrapper .cmplz-unlinked-mode .cmplz-dropdown summary div input[data-category=functional] {
+    visibility: hidden;
+}
+.cmplz-hidden {
+    display: none !important;
+}
+.policy-content .cmplz-dropdown h4 {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.policy-content .cmplz-dropdown h5 {
+  margin: 0;
+}
+
+.policy-content .cmplz-dropdown p,
+.policy-content .cmplz-dropdown a {
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.policy-content .cmplz-dropdown p,
+.policy-content .cmplz-dropdown h4,
+.policy-content .cmplz-dropdown ul {
+  padding: 0 15px;
+}
+
+.policy-content .cmplz-dropdown .cmplz-service-description,
+.policy-content .cmplz-dropdown .cmplz-sharing-data {
+  display: inline-block;
+  width: calc(50% - 35px);
+  vertical-align: top;
+  padding: 0 15px 15px;
+}
+
+.policy-content #cmplz-cookies-overview .cmplz-dropdown.cmplz-dropdown-cookiepolicy .cookies-per-purpose {
+    /* grid-column: span 2;
+    grid-template-columns: 1fr 1fr 1fr; */
+    display: grid;
+    border: 1px solid #dadada;
+    grid-gap: 1px;
+    background-color: #dadada;
+    margin-bottom: 10px;
+    grid-template: "purpose purpose purpose" "header1 header2 header3" auto;
+}
+#cmplz-cookies-overview .cmplz-dropdown .cookies-per-purpose div {
+    background-color: white;
+    padding: 15px;
+}
+#cmplz-cookies-overview .cmplz-dropdown .cookies-per-purpose .purpose {
+    grid-area: purpose;
+}
+#cmplz-cookies-overview .cmplz-dropdown .cookies-per-purpose .name-header {
+
+    grid-area: header1;
+    background-color: #f7f7f7;
+}
+#cmplz-cookies-overview .cmplz-dropdown .cookies-per-purpose .retention-header {
+
+    grid-area: header2;
+    background-color: #f7f7f7;
+}
+#cmplz-cookies-overview .cmplz-dropdown .cookies-per-purpose .function-header {
+
+    grid-area: header3;
+    background-color: #f7f7f7;
+}

@@ -10,7 +10,7 @@ export default async function Page({params}) {
             notFound()
         }
     return (
-        <RenderBlock blocks={data.blocks} title={data.title} />
+        <RenderBlock blocks={data.blocks} title={data.title} content={data.content} bodyClasses={data.bodyClasses}/>
     )
 }
 

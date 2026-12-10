@@ -8,6 +8,8 @@ export const getPage = async (uri) => {
           ... on Page {
             blocks(postTemplate: false)
             title
+            content
+            bodyClasses
           }
 
           ... on Post {
@@ -44,5 +46,7 @@ export const getPage = async (uri) => {
   return {
     blocks,
     title: data.nodeByUri?.title || "",
+    content: data.nodeByUri?.content || "",
+    bodyClasses: data.nodeByUri?.bodyClasses || [],
   };
 };
