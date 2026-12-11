@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getPostBySlug } from "utils/getPostBySlug";
+import { getSeo } from "utils/getSeo";
 
 export default async function PostPage({ params }) {
   const { slug } = await params;
@@ -58,4 +59,26 @@ export default async function PostPage({ params }) {
       </article>
     </main>
   );
+}
+
+export async function generateMetadata({params}) {
+    const { slug } = await params;
+
+  // [...slug] retourne toujours un tableau
+  const postSlug = Array.isArray(slug) ? slug.at(-1) : slug;
+
+  // Évite de traiter les requêtes Chrome DevTools
+  if (
+    postSlug === "com.chrome.devtools.json" ||
+    postSlug === "appspecific"
+  ) {
+    notFound();
+  }
+
+    const seo = await getSeo(postSlug );
+    // slug name of folder [...slug] if floder name is [...jim] use params.jim.join("/")
+    return {
+        title: seo?.title || "",
+        description: seo?.metaDesc || "",
+    }
 }

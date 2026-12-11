@@ -11,9 +11,9 @@ import { theme } from "theme";
 import Image from "next/image";
 import Link from "next/link";
 import { Gallery } from "components/Gallery";
-import ContactForm from "components/ContactForm/ContactForm";
 import { getFormID } from "utils/getFormID";
 import { ManageCookiesButton } from "components/Cookies";
+import ContactFormSection from "components/ContactFormSection/ContactFormSection";
 
 export const RenderBlock = async ({ blocks, title, content, bodyClasses }) => {
   console.log("CONTENT:", content);
@@ -245,7 +245,8 @@ export const RenderBlock = async ({ blocks, title, content, bodyClasses }) => {
 
           case "acf/contact-form": {
   const formId = getFormID(block);
-  return <ContactForm key={block.id} formId={formId} />;
+  // return <ContactForm key={block.id} formId={formId} />;
+  return <ContactFormSection key={block.id} formId={formId}/>
 }
           /*
            * --------------------------------
