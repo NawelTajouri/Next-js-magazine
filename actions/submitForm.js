@@ -64,6 +64,6 @@ export async function submitForm(formId, formData) {
     return { success: true, confirmation };
   } catch (error) {
     console.error(error);
-    return { message: "L’envoi a échoué. Veuillez réessayer." };
+    return { message: "L’envoi a échoué! Veuillez réessayer." };
   }
 }
